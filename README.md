@@ -1,4 +1,6 @@
-# MyLanguage Project
+# The Kea Project
+
+---
 
 A fast, close-to-the-metal programming language.
 
