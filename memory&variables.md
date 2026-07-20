@@ -1,5 +1,7 @@
 # Memory allocation and variables
 
+---
+
 In Kea, variables are treated as named memory allocations.
 The `new` keyword allocates memory according to the specified data type and associates it with an identifier (variable name).
 Alternatively, the `delete` keyword releases the allocated memory and the identifier (variable) becomes invalid.
