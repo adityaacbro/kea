@@ -7,3 +7,4 @@ Welcome to the Kea project!
 - Data types
 - Operators
 - Comments
+- Functions and structs
