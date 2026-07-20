@@ -1,5 +1,7 @@
 # Operators
 
+---
+
 Operators perform operations on values and memory.
 
 ---
