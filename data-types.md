@@ -1,5 +1,7 @@
 # Data types
 
+---
+
 Data types in **Kea** are primarily based on memory size rather than the kind of data being stored.
 
 ## Signed memory types:
